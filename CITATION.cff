@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the original surveys described in CREDITS.md."
+title: "Astronomy — Jonathan Win's observational research"
+authors:
+  - family-names: Win
+    given-names: Jonathan
+repository-code: "https://github.com/jonathanwin4/astronomy"
+url: "https://skydex.org/gaia-083726-001811-candidate-triple"

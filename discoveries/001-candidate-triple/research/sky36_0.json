@@ -1,0 +1,7 @@
+{
+  "query": "SELECT source_id,ra,dec,parallax,parallax_error,pmra,pmdec,ruwe,phot_g_mean_mag FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',36,0,10)) AND parallax>3.3 AND parallax_over_error>7",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "utc": "2026-12-14T01:04:11.848767+00:00",
+  "sha256": "26f0da5ac3f7a314875bb92c20fd4bea5561bf06b82b7f5087ac9b268e9e880d",
+  "rows": 37909
+}

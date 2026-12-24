@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('pd4fit.py').read_text().replace('pd4fits.csv','pd4hfits.csv').replace("['Lz','Lr','Lg','Pi','Pz','Py','Pr','Pg']","['Lr','Lg','Lz']").replace('ls-dr10','hsc-dr3').replace('.262 if ls','.168 if ls').replace('[-6:7,-6:7]','[-9:10,-9:10]').replace('6:-6','8:-8').replace('Y+12','Y+17').replace('X+12','X+17').replace('y-12:y+13,x-12:x+13','y-17:y+18,x-17:x+18').replace('9:16','12:23').replace('169','361').replace('[-4,-4','[-7,-7').replace('[4,4,4','[7,7,4').replace('3*np.cos','4*np.cos').replace('3*np.sin','4*np.sin').replace('[-3,-3','[-6,-6').replace('[3,3,4','[6,6,4').replace('<.016','<.011')
+exec(s)

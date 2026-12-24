@@ -1,0 +1,3 @@
+from rv4dl import *
+urls={'svo':'https://svo2.cab.inta-csic.es/theory/newov2/ssap.php?model=koester2&teff=8000&logg=8.0','svo2':'https://svo2.cab.inta-csic.es/theory/ssap.php?model=koester2&teff=8000&logg=8.0','ko':'https://svo2.cab.inta-csic.es/theory/newov2/index.php?models=koester2','grid':'https://api.github.com/repos/vedantchandra/corv/git/trees/main?recursive=1','read':'https://raw.githubusercontent.com/jbochanski/SDSS-templates/master/README.md','corv':'https://api.github.com/repos/vedantchandra/corv/git/trees/master?recursive=1'}
+with cf.ThreadPoolExecutor(6) as p:list(p.map(dl,urls.items()))

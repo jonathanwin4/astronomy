@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env*
+projection.csv
+**/cache/sky*.csv
+**/cache/tf*.csv
+.DS_Store
