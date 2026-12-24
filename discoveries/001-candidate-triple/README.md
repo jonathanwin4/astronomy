@@ -4,9 +4,9 @@
 
 The bright point at the center of the [Legacy Survey image](media/skydex-dr10.jpg) contains two Gaia sources. Subaru separates them. Could the fainter blue source, B, belong to the wide pair A and C?
 
-![Wide field and close-up](media/SkyDex-dark-field.png)
+![Subaru filter sweep and prediction errors for 51 Gaia scans](media/SkyDex-dark-reveal.gif)
 
-[Watch the filter sweep and motion test](media/SkyDex-dark-reveal.mp4) · [Search infographic](media/SkyDex-X-research-graphic.png) · [Submission snapshot](skydex.md)
+[Full-resolution MP4](https://raw.githubusercontent.com/jonathanwin4/astronomy/main/discoveries/001-candidate-triple/media/SkyDex-dark-reveal.mp4) · [Search infographic](media/SkyDex-X-research-graphic.png) · [Submission snapshot](skydex.md)
 
 ## What the measurements show
 
@@ -40,7 +40,7 @@ At an assumed common distance of about 300 parsecs, the projected separations ar
 | Prior associations | [Catalogue audit](research/PD004-step3-review.md) · [December 20 update](research/PD004-dec20-review.md) · [Query receipts](research/PD004-dec20-sources.csv) |
 | Spectroscopy | [Stellar type](research/PD004-spectroscopy.md) · [Velocity tests](research/PD004-velocity-tests.md) · [Line diagnostics](research/PD004-diagnostics.csv) |
 | Component C | [Profile analysis](research/PD004-C-pair-review.md) · [Map](media/PD004-C-map.png) · [Follow-up tests](research/PD004-D-followup.md) |
-| Visualization | [Media gallery](media/) · [Illustrative 3D animation](media/Gaia-triple-handle.mp4) — hypothetical orbits only |
+| Visualization | [Media gallery](media/) · [Illustrative 3D animation](media/#illustrative-3d-model) — hypothetical orbits only |
 
 ## Reproduction
 

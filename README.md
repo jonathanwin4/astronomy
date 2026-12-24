@@ -4,9 +4,9 @@ I search public sky surveys for overlooked connections between catalogued stars.
 
 ## 001  ·  Could a known binary have a third star?
 
-[![Legacy Survey view of A and C with a Subaru close-up separating A and B](discoveries/001-candidate-triple/media/SkyDex-dark-field.png)](discoveries/001-candidate-triple/)
+[![Legacy Survey field, Subaru close-up and Gaia motion test](discoveries/001-candidate-triple/media/SkyDex-dark-reveal.gif)](discoveries/001-candidate-triple/)
 
-[Read the investigation](discoveries/001-candidate-triple/) · [Watch the 13-second video](discoveries/001-candidate-triple/media/SkyDex-dark-reveal.mp4) · [SkyDex entry](https://skydex.org/gaia-083726-001811-candidate-triple) · [Merged submission](https://github.com/macrogrants/skydex/pull/2669)
+[Read the investigation](discoveries/001-candidate-triple/) · [Full-resolution MP4](https://raw.githubusercontent.com/jonathanwin4/astronomy/main/discoveries/001-candidate-triple/media/SkyDex-dark-reveal.mp4) · [SkyDex entry](https://skydex.org/gaia-083726-001811-candidate-triple) · [Merged submission](https://github.com/macrogrants/skydex/pull/2669)
 
 A and C were already known as a wide pair. Subaru resolves a second source just **0.784 arcseconds** from A. Across 51 Gaia scans, B’s position is much easier to predict if it moves with A. Whether gravity holds all three together remains an open question.
 
