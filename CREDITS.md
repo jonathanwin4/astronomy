@@ -1,9 +1,15 @@
-# Citation and credits
+# Credits and citations
 
-- **For the repository as a whole**, cite Jonathan Win, *Astronomy*, GitHub. Include the commit you used to identify the version. [Repository citation metadata](CITATION.cff)
-- **For a specific discovery**, use the citation in that discovery’s README. Include its public record when available and the commit you used for any data or code. [Discovery index](README.md)
-- **For survey data, images or catalogues**, also cite the original releases and use the acknowledgments listed in the discovery’s README. The original providers’ terms apply to their material.
+This repository is maintained by Jonathan Win and collects astronomical findings, candidate reports, and reproducible analyses. Each discovery’s README records its contributors, data sources, prior work, and acknowledgments.
 
-## Discovery credits
+## Citing the repository
 
-- [001 · Candidate co-moving third star near 2MASS J08372671+0018119](discoveries/001-candidate-triple/#citation-and-credits)
+For the collection as a whole, cite Jonathan Win, *Astronomy*, GitHub. Include the commit you used if you’re referencing a specific version. See [CITATION.cff](CITATION.cff) for the repository citation.
+
+## Citing a discovery
+
+For an individual finding, use the citation in that discovery’s README. Include its title, author or contributors, and public record when available. If you use code or analysis files from this repository, include the commit you used.
+
+## Crediting survey data and prior work
+
+Cite the original surveys, catalogues, and publications relevant to your use. Follow the attribution and data-use terms of each provider. Discovery READMEs list the sources and acknowledgments for their own analyses.
