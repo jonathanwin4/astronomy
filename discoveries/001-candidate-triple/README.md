@@ -46,7 +46,7 @@ The table gives catalogue values with formal one-standard-error uncertainties. O
 
 *Figure 2. Legacy Survey DR10 via SkyDex at left and Subaru HSC-SSP PDR3 g and r data at right. North is up and east is left.*
 
-Using five nearby stars as alternative image profiles gave A–B separations of **0.7775–0.7856 arcseconds** in g and r. These fits reuse the same exposures. The z result was inconsistent. [Image fits](analysis/fits.csv) · [Original Subaru FITS](research/PD004-Subaru-original.fits)
+Using five nearby stars as alternative image profiles gave A–B separations of **0.7775–0.7856 arcseconds** in g and r. The median B/A flux ratio is **1.98 in g and 0.59 in r**. B is substantially bluer than A. That color is consistent with a white dwarf, although its type remains uncertain. These fits reuse the same exposures. The z result was inconsistent. [Image fits](analysis/fits.csv) · [Original Subaru FITS](research/PD004-Subaru-original.fits)
 
 ## Do the stars move together?
 
@@ -59,7 +59,7 @@ Using five nearby stars as alternative image profiles gave A–B separations of 
 
 *Figure 3. The arrows start at different horizontal positions for clarity. The right panel shows the same motions in a common coordinate system with marginal one-standard-error bars. East is positive to the right on this plot.*
 
-All three stars move roughly 30 mas per year, mainly southward. The catalogue resolves small differences, particularly between A and C. A separate fit to matched Gaia scans tests how well B tracks A over five years.
+All three stars move roughly 30 mas per year, mainly southward. The catalogue motions of A and C differ slightly. Fitting C’s scan-angle variation shifts its motion by about 0.07 mas/yr on each axis relative to the catalogue and weakens the evidence for a difference. Approximate two-component tests give p ≈ 0.03 with separate parallaxes and p ≈ 0.14 with a shared parallax. These estimates use marginal errors and ignore correlations. [Fit values](research/PD004-step1.log) A separate fit to matched Gaia scans tests how well B tracks A over five years.
 
 <p align="center">
   <picture>
@@ -83,27 +83,31 @@ The fitted motion of B relative to A was **+0.38 ± 0.54 mas/yr east** and **+0.
 
 *Figure 5. C has the smallest formal uncertainty and contributes most of the weight.*
 
-The common-parallax estimate is **3.339 ± 0.035 mas** under independent catalogue errors, corresponding to about 299 parsecs. The fit gives χ² = 3.63 for two degrees of freedom. Parallax zero-point errors and blending can affect this estimate. The measurements allow a common distance but leave the depth of the system unresolved.
+The common-parallax estimate is **3.339 ± 0.035 mas** under independent catalogue errors, corresponding to about 299 parsecs. The fit gives χ² = 3.63 for two degrees of freedom. Subtracting Gaia DR4’s tentative parallax biases would raise the weighted mean to **3.405 mas** (about 294 pc). The shift of 0.067 mas is about 1.9 times the formal error of 0.035 mas. Figure 5 shows the original catalogue values. Blending remains a possible source of bias. The measurements allow a common distance but leave the depth of the system unresolved.
 
 ## Can gravity hold all three together?
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/binding-dark.png">
-    <img src="media/binding-light.png" width="100%" alt="The inner speed interval is below the maximum escape speed. The outer interval crosses its limit of 0.567 km/s.">
+    <img src="media/binding-light.png" width="100%" alt="For A–B, the fitted speed is 0.463 km/s, below the 2.442 km/s limit. For AB–C, weighted fits give 0.270 and 0.296 km/s, below the escape limits. Equal-weight visits give 0.627 km/s, above the 0.569 km/s limit.">
   </picture>
 </p>
 
-*Figure 6. Dots show fitted relative speeds in the sky plane. Purple lines span the 16th to 84th percentiles of simulated speeds. Orange marks give maximum escape speeds at the projected separations.*
+*Figure 6. Panel A compares both pairs using the reference fit. Panel B shows how three fitting methods change the outer speed estimate on an expanded scale. CCDs are individual Gaia detector measurements. Dots mark fitted sky speeds, purple bars span the 16th–84th percentiles of simulated speeds, and orange ticks mark maximum escape speeds at the projected separations. Percentages show how often simulated speeds exceed the limit under each model. They do not give the probability of binding. Adding measurement scatter tends to raise the simulated speeds above the fitted values, so these percentages run high. They also assume the masses given below.*
 
 | Comparison | Projected separation | Fitted speed | 16th–84th percentiles | Maximum escape speed |
 |---|---:|---:|---:|---:|
 | A to B | 236 AU | 0.463 km/s | 0.304–1.034 | 2.442 km/s |
 | AB center of mass to C | 8,030 AU | 0.270 km/s | 0.205–0.678 | 0.567 km/s |
 
-This calculation assumes masses of 0.20, 0.595 and 0.66 solar masses for A, B and C. A joint fit to individual Gaia detector measurements gives a shared parallax of 3.316 ± 0.037 mas and allows a third scan-angle harmonic for C. The percentile ranges propagate measurement scatter at fixed masses. Greater depth lowers the escape speed.
+This calculation assumes masses of 0.20, 0.595 and 0.66 solar masses for A, B and C. The assumed mass for B comes from a hydrogen-atmosphere white dwarf cooling model at the shared distance (8,000 K, log g = 8). B’s mass has yet to be measured. If B had a mass of 0.15 solar masses, the fitted outer speed would fall to 0.172 km/s and the outer escape limit to 0.471 km/s. [Spectroscopic assumptions](research/PD004-spectroscopy.md)
 
-**The outer orbit is the limiting case.** Even at zero depth, the fitted outer sky speed leaves room for less than about 0.50 km/s of relative radial motion under these assumptions. C’s catalogue radial velocity alone has an uncertainty of 5.15 km/s. [Model table](research/PD004-step1.csv) · [Sensitivity analysis](research/PD004-step1-review.md)
+The inverse-variance weighted fit to individual Gaia detector measurements gives a shared parallax of 3.316 ± 0.037 mas and allows a third scan-angle harmonic for C. The percentile ranges propagate measurement scatter at fixed masses. Greater depth lowers the escape speed.
+
+**The outer result depends on the fit.** Giving visits equal weight and fitting separate parallaxes gives an outer speed of **0.627 km/s**, above the 0.569 km/s escape limit. In that calculation, 69% of simulated speeds exceed the limit, compared with 27% for the reference fit in Figure 6A. Weighting individual detector measurements while retaining separate parallaxes gives 0.296 km/s, with 36.9% of draws above the limit (Figure 6B).
+
+For the Figure 6A reference fit at zero depth, the fitted outer sky speed leaves room for less than about 0.50 km/s of relative radial motion under these assumptions. C’s catalogue radial velocity alone has an uncertainty of 5.15 km/s. [Model table](research/PD004-step1.csv) · [Sensitivity analysis](research/PD004-step1-review.md)
 
 ## Search and chance alignment
 
@@ -116,7 +120,7 @@ This calculation assumes masses of 0.20, 0.595 and 0.66 solar masses for A, B an
 
 *Figure 7. The first count represents stars. Subsequent counts represent possible three-star configurations.*
 
-The field controls estimated 0.00089–0.00115 chance configurations across the search for an unrelated inner star under two choices of comparison region and a retrospective compactness cut. The cut was chosen after inspecting the target. These counts depend on selection and blending assumptions and cannot be interpreted as odds of binding. [Control study](research/PD004-step2-review.md) · [Field counts](research/expanded-fields.csv)
+With the original search geometry, the field controls predict **7.9–9.3 chance configurations** involving an unrelated inner star across the 24 fields. After inspecting this target, I applied tighter angular limits of 0.785 arcseconds for the inner pair and 27 arcseconds for the outer separation. The same method then gives 0.00089–0.00115 expected configurations. Both ranges reflect two choices of comparison region. These counts depend on selection and blending assumptions and cannot be interpreted as odds of binding. [Control study](research/PD004-step2-review.md) · [Field counts](research/expanded-fields.csv)
 
 ## Spectroscopy
 
@@ -139,7 +143,7 @@ A close companion could cause asymmetric light, but sampling and detector effect
 
 ## Prior work and next observations
 
-All three sources were already catalogued. El-Badry et al. and Shariat et al. identified A and C as a pair. The proposed addition is B. Searches through December 20, 2026 found no earlier explicit A–B association in the records reviewed. [Catalogue audit](research/PD004-step3-review.md) · [Final search](research/PD004-dec20-review.md) · [Queries](research/PD004-dec20-sources.csv)
+All three sources were already catalogued. El-Badry et al. and Shariat et al. identified A and C as a pair. The proposed addition is B. Searches through December 20, 2026 found no earlier explicit A–B association in the records reviewed. For the submission, the last successful SIMBAD check was December 17, 2026. Both SIMBAD and TNS were unavailable during the December 20 refresh. [Catalogue audit](research/PD004-step3-review.md) · [Final search](research/PD004-dec20-review.md) · [Queries](research/PD004-dec20-sources.csv)
 
 Repeated high-resolution imaging could track A and B independently and test C for a second light source. Resolved spectroscopy of A and B, together with more precise velocities for C, could constrain the outer relative speed.
 
@@ -180,6 +184,8 @@ The [research archive](research/) includes historical working notes. Some explor
 Cite Jonathan Win, “Candidate co-moving third star near 2MASS J08372671+0018119,” December 2026. Include the SkyDex record and the GitHub commit you used. [SkyDex record](https://skydex.org/gaia-083726-001811-candidate-triple) · [Repository citation guide](../../CREDITS.md)
 
 Jonathan Win carried out this investigation with OpenAI Codex assistance (GPT-6.3 Astra) for analysis, code, visualizations and writing. The observations come from the survey teams.
+
+**Review.** Claude Opus 5.6 served as an AI reviewer of the analysis and write-up. This is not independent scientific confirmation.
 
 * **Gaia**. This work uses data from the [European Space Agency Gaia mission](https://www.cosmos.esa.int/web/gaia) processed by the [Data Processing and Analysis Consortium](https://www.cosmos.esa.int/web/gaia/dpac/consortium). National institutions supporting the Gaia Multilateral Agreement funded DPAC.
 * **Subaru**. The close-ups use [Hyper Suprime-Cam Subaru Strategic Program PDR3](https://hsc-release.mtk.nao.ac.jp/doc/index.php/sample-page/pdr3/) observations obtained with the Subaru Telescope, operated by the National Astronomical Observatory of Japan. The FITS cutout was delivered by the [Legacy Surveys viewer](https://www.legacysurvey.org/viewer?ra=129.361335&dec=0.303153&layer=hsc-dr3&zoom=18).
