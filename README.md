@@ -1,7 +1,7 @@
 <h1 align="center">Jonathan Win · Astronomy</h1>
 
 <p align="center">
-  I search public sky surveys for overlooked connections.
+  I search public sky surveys for overlooked candidates and connections.
 </p>
 
 <p align="center">
