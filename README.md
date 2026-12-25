@@ -1,7 +1,7 @@
 <h1 align="center">Jonathan Win · Astronomy</h1>
 
 <p align="center">
-  I search public sky surveys for overlooked objects.
+  I search public sky surveys for overlooked connections between catalogued stars.
 </p>
 
 <p align="center">
@@ -10,54 +10,71 @@
   <a href="https://x.com/jonathanwin_">@jonathanwin_</a>
 </p>
 
-## 001 · Could a known binary have a third star?
+## 001 · 2MASS J08372671+0018119
 
-Nearly 1,000 light-years away, two stars known as A and C form a wide pair. Look closely at the central point of light in the image below. Subaru resolves **two sources just 0.784 arcseconds apart**. One is A. The other, B, may be a third member of the system.
-
-<p align="center">
-  <a href="discoveries/001-candidate-triple/">
-    <img src="discoveries/001-candidate-triple/media/SkyDex-dark-reveal.gif"
-         width="720" alt="Legacy Survey field with A and B at the center and C at lower right, followed by a Subaru close-up and Gaia motion test">
-  </a>
-</p>
+**Could a known binary have a third star?** Nearly 1,000 light-years away, A and C form a known wide pair. The 2MASS identifier refers to the combined light of A and a close source, B. Gaia records them separately. I investigated whether B moves with A.
 
 <p align="center">
-  <a href="discoveries/001-candidate-triple/">Read the investigation</a> ·
-  <a href="https://raw.githubusercontent.com/jonathanwin4/astronomy/main/discoveries/001-candidate-triple/media/SkyDex-dark-reveal.mp4">Full-resolution MP4</a> ·
-  <a href="https://skydex.org/gaia-083726-001811-candidate-triple">SkyDex entry</a> ·
-  <a href="https://github.com/macrogrants/skydex/pull/2669">Merged submission</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="discoveries/001-candidate-triple/media/orbits-dark.webp">
+    <img src="discoveries/001-candidate-triple/media/orbits-light.webp"
+      width="100%"
+      alt="A and B shown as a possible inner pair, with C farther away.">
+  </picture>
 </p>
+
+*Figure 1. One possible arrangement. The orbits are hypothetical and the inner pair is enlarged. The projected separations assume a distance of about 300 parsecs.*
+
+[Read the investigation](discoveries/001-candidate-triple/) · [SkyDex entry](https://skydex.org/gaia-083726-001811-candidate-triple) · [Merged submission](https://github.com/macrogrants/skydex/pull/2669)
+
+### What do the telescopes see?
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="discoveries/001-candidate-triple/media/observations-dark.png">
+    <img src="discoveries/001-candidate-triple/media/observations-light.png"
+      width="100%"
+      alt="The Legacy Survey field shows A and B together at center and C at lower right. Subaru resolves A above B.">
+  </picture>
+</p>
+
+*Figure 2. The square in the Legacy Survey DR10 image marks the location of A and B. The Subaru HSC-SSP PDR3 close-up combines g and r observations. North is up and east is left.*
+
+The two sources are just **0.784 arcseconds apart** in Gaia. Fitting the Subaru images with five nearby stars as reference profiles gave separations of 0.7775–0.7856 arcseconds across the two filters.
 
 ### Does B move with A?
 
-Gaia catalogued all three sources separately. To test whether B belongs with the known pair, I compared two predictions for B’s position over five years. One model assumes B moves with A. The other treats B as a background source with zero proper motion. Both account for annual parallax.
+I compared two predictions for B’s position over five years. One model assumes B moves with A. The other treats B as a background source with zero proper motion. Both account for annual parallax.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
       srcset="discoveries/001-candidate-triple/media/gaia-motion-dark.png">
     <img src="discoveries/001-candidate-triple/media/gaia-motion-light.png"
-         width="100%"
-         alt="Across 51 Gaia scans, prediction errors cluster near zero for shared motion and reach nearly 100 milliarcseconds for the stationary background model.">
+      width="100%"
+      alt="Shared motion gives 2.75 mas RMS error across 51 scans, compared with 37.95 mas for a stationary background source.">
   </picture>
 </p>
 
-*Figure 1. Each point shows the absolute error in a prediction for a Gaia scan held out of the fit. Errors are measured in milliarcseconds (mas).*
+*Figure 3. Each point shows the absolute prediction error for a Gaia scan held out of the fit. The unit is a milliarcsecond (mas).*
 
-Across 51 scans, the root-mean-square prediction error was **2.75 mas for shared motion** and **37.95 mas for the stationary background model**. The evidence supports B as a candidate co-moving companion. Whether gravity binds all three stars remains open.
+Across 51 scans, the root-mean-square prediction error was **2.75 mas for shared motion** and **37.95 mas for the stationary background model**. B is a candidate co-moving companion. Whether gravity binds all three stars remains open.
 
 ### How the candidate surfaced
 
-This search covered 24 Gaia DR4 fields. The counts below describe the selection process for entry 001.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="discoveries/001-candidate-triple/media/search-dark.png">
+    <img src="discoveries/001-candidate-triple/media/search-light.png"
+      width="100%"
+      alt="1,027,381 Gaia sources across 24 fields yielded 6,794 configurations, 1,215 isolated, 346 passing quality cuts, 61 reviewed and six shortlisted.">
+  </picture>
+</p>
 
-| Search stage | Count |
-| --- | ---: |
-| Unique Gaia DR4 sources | 1,027,381 |
-| Initial three-star configurations | 6,794 |
-| Isolated configurations | 1,215 |
-| Isolated configurations passing quality cuts | 346 |
-| Reviewed | 61 |
-| Shortlisted for investigation | 6 |
+*Figure 4. The search began with individual Gaia sources. Each later count refers to a possible three-star configuration.*
 
 <details>
 <summary><strong>Reproduce the measurements for entry 001</strong></summary>
