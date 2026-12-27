@@ -1,6 +1,12 @@
 <h1 align="center">Jonathan Win · Astronomy</h1>
 
 <p align="center">
+  <a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-blue"></a>
+  <img alt="Python 3.10" src="https://img.shields.io/badge/python-3.10-blue">
+  <img alt="Gaia DR4" src="https://img.shields.io/badge/Gaia-DR4-blue">
+</p>
+
+<p align="center">
   I search public sky surveys for overlooked candidates and connections.
 </p>
 
