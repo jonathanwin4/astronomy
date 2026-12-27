@@ -92,3 +92,13 @@ python check_fields.py
 [Detailed instructions](discoveries/001-candidate-triple/#reproduction) · [Analysis code and data](discoveries/001-candidate-triple/analysis/) · [Survey acknowledgments](discoveries/001-candidate-triple/#citation-and-credits)
 
 </details>
+
+## License
+
+Original source code in this repository is licensed under the [MIT License](LICENSE).
+
+This license does not cover research reports, scientific write-ups, figures, animations, videos, datasets, or third-party material. Original non-code content remains under the author's copyright, except where otherwise indicated.
+
+Survey data, catalogue entries, and astronomical imagery remain subject to their respective providers' terms and attribution requirements.
+
+See [CREDITS.md](CREDITS.md) for data sources and acknowledgments and [CITATION.cff](CITATION.cff) for citation information.
